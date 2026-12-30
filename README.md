@@ -1,4 +1,6 @@
-<a href="https://dev.henrykaua.com.br"><img src="https://raw.githubusercontent.com/henryzsh/henry-dev/main/public/img/og-henry.png" alt="Henry Kauã, de Fortaleza: eu gosto de devolver tempo pras pessoas. RPA, automações e integrações." width="100%"></a>
+<img src="https://raw.githubusercontent.com/henryzsh/henry-dev/main/public/img/avatar-henry.png" alt="Henry em pixel art" width="96">
+
+### Eu gosto de devolver tempo pras pessoas.
 
 Trabalho com TI numa contabilidade em Fortaleza, onde crio RPA, automações e integrações. Também faço sites para quem atende pelo WhatsApp.
 
