@@ -1,7 +1,3 @@
-<img src="https://raw.githubusercontent.com/henryzsh/henry-dev/main/public/img/avatar-henry.png" alt="Henry em pixel art" width="96">
-
-### Eu gosto de devolver tempo pras pessoas.
-
 Trabalho com TI numa contabilidade em Fortaleza, onde crio RPA, automações e integrações. Também faço sites para quem atende pelo WhatsApp.
 
 **[Portfólio e blog](https://dev.henrykaua.com.br)** · **[LinkedIn](https://www.linkedin.com/in/henry-kaua/)** · **[Quer um site?](https://henrykaua.com.br)**
